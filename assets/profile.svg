@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 244" width="1000" height="244" role="img" aria-labelledby="name desc">
+  <title id="name">Sahil Kumar — Backend engineering and applied AI</title>
+  <desc id="desc">A highlighted passage on a stack of documents leads to a matching citation.</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".2">
+      <stop stop-color="#0b1727"/>
+      <stop offset="1" stop-color="#102c3a"/>
+    </linearGradient>
+    <radialGradient id="pool">
+      <stop stop-color="#118987" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#118987" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheet" x2=".9" y2=".95">
+      <stop stop-color="#264e60"/>
+      <stop offset="1" stop-color="#123340"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2=".2">
+      <stop stop-color="#5591a1"/>
+      <stop offset=".5" stop-color="#a1f6dd"/>
+      <stop offset="1" stop-color="#4098a1"/>
+    </linearGradient>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="20" height="20">
+      <circle cx="2" cy="2" r="1.1" fill="#9de4dc" opacity=".3"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="244" rx="18"/></clipPath>
+    <path id="page" d="M620 84 756 16Q764 12 772 16L866 63Q874 67 866 71L730 139Q722 143 714 139L620 92Q612 88 620 84Z"/>
+    <g id="register" stroke="#97d9d3" stroke-width="1.3">
+      <path d="M-5 0H5M0-5V5"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="244" fill="url(#ink)"/>
+    <ellipse cx="743" cy="127" rx="300" ry="224" fill="url(#pool)"/>
+    <path d="M505 0H1000V244H505Z" fill="url(#dots)" opacity=".65"/>
+    <g fill="none" stroke="#69bdc5" stroke-width="1" opacity=".22">
+      <path d="m478 159 353-177M508 215 1016-39M584 260 1016 44M748 257 1016 123M553-21 1011 208M469 4 992 266M738-22 1016 117"/>
+    </g>
+    <g opacity=".6">
+      <use href="#register" x="562" y="42"/>
+      <use href="#register" x="942" y="42"/>
+      <use href="#register" x="562" y="202"/>
+      <use href="#register" x="942" y="202"/>
+    </g>
+    <g stroke-width="1.8" stroke-linejoin="round">
+      <use href="#page" y="84" stroke="#4b8996" stroke-dasharray="4 6" fill="none"/>
+      <use href="#page" y="68" stroke="#428092" fill="#102937"/>
+      <use href="#page" y="62" stroke="#5ba6b4" fill="url(#sheet)"/>
+      <use href="#page" y="37" stroke="#379498" fill="#0f2936"/>
+      <use href="#page" y="31" stroke="#77c8c8" fill="url(#sheet)"/>
+      <use href="#page" y="6" stroke="#449b9e" fill="#112b37"/>
+      <use href="#page" stroke="url(#edge)" stroke-width="2.3" fill="url(#sheet)"/>
+    </g>
+    <g transform="matrix(1 -.5 1 .5 642 88)" stroke-linecap="round" fill="none">
+      <path d="M0 0H48" stroke="#ddfaf4" stroke-width="7"/>
+      <path d="M0 17H104M0 28H86M0 57H59M68 57H102M0 68H40" stroke="#88bec4" stroke-width="4"/>
+      <rect x="-3" y="36" width="116" height="14" rx="3" fill="#5ce6bc"/>
+      <path d="M2 43H21M28 43H65M72 43H97" stroke="#16463f" stroke-width="3"/>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path id="trace" d="M784 60 894 115V150" stroke="#66f2c3" stroke-width="2.5"/>
+      <circle cx="784" cy="60" r="5.5" fill="#102b37" stroke="#7affd1" stroke-width="2.5"/>
+      <g transform="translate(894 165)">
+        <circle r="30" fill="#103e44" stroke="#44b29d" stroke-width="1.5"/>
+        <circle r="22" fill="#63edbd"/>
+        <path d="M-10 0-3 7 10-7" stroke="#0c423c" stroke-width="5"/>
+      </g>
+      <path d="m565 141 33-16 42 21" stroke="#6ea1ad" stroke-width="1.7" stroke-dasharray="3 5"/>
+      <circle cx="565" cy="141" r="4" fill="#9cbbd0"/>
+    </g>
+    <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+      <text x="50" y="125" font-size="79" font-weight="700" letter-spacing="-3.2" fill="#f6f9fc">Sahil Kumar</text>
+      <text x="54" y="175" font-size="29" font-weight="500" letter-spacing="-.45" fill="#87efd4">Backend engineering &amp; applied AI</text>
+    </g>
+  </g>
+</svg>
